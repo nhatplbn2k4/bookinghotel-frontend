@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/">
+  <meta charset="utf-8">
+  <title>Hoteler - Hotel Booking HTML Template</title>
+  <style>
+    /* Critical CSS để tránh FOUC */
+    body {
+      visibility: hidden;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    body.ready {
+      visibility: visible;
+      opacity: 1;
+    }
+  </style>
+  <link rel="shortcut icon" href="assets/customer/images/favicon.png" type="image/x-icon">
+  <link rel="icon" href="assets/customer/images/favicon.png" type="image/x-icon">
+  <link rel="preconnect" href="/assets">
+  <link rel="dns-prefetch" href="/assets">
+  
+  <!-- Responsive -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+</head>
+
+<body>
+  <app-root></app-root>
+  
+  <script data-cfasync="false" src="https://yourdomain.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+</body>
+
+</html>
